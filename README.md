@@ -10,3 +10,8 @@ Requirements
 python-flask python-pywebview iproute2 nmap arp-scan netdiscover masscan fping
 ```
 
+How To Run?
+
+```
+sudo python3 ScanIT.py
+```
